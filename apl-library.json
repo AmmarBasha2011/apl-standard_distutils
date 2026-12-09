@@ -1,20 +1,20 @@
 {
-  "name": "standard_distutils",
-  "package": "standard-distutils",
-  "version": "1.0.0",
-  "title": "مكتبة standard_distutils — مكتبة distutils للغة APL للغة APL",
-  "description": "مكتبة distutils للغة APL. كلمات عربية للغة APL تلف حزمة distutils.",
-  "entry": "standard_distutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "standard-distutils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "standard_distutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-standard_distutils"
+ "name": "standard_distutils",
+ "package": "standard-distutils",
+ "version": "1.0.0",
+ "title": "مكتبة standard_distutils للغة APL",
+ "description": "مكتبة distutils للغة APL. كلمات عربية للغة APL تلف حزمة distutils.",
+ "entry": "standard_distutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "standard-distutils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "standard_distutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-standard_distutils"
 }
