@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة standard_distutils للغة APL
 
 مكتبة distutils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `distutils`.
